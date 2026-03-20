@@ -25,7 +25,7 @@ This version has been ported to QGIS 4.0 (Qt6/PyQt6) with the following changes:
 
 ## License
 
-GPL v2+. See [LICENSE](LICENSE) for details.
+GPL v2+. See [LICENSE.md](LICENSE.md) for details.
 
 ## Original Author
 
