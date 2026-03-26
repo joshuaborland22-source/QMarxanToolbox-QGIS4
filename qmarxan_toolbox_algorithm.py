@@ -2843,7 +2843,6 @@ class QMarxanToolboxCalibrateIterations(QgsProcessingAlgorithm):
         plt.clf()
         plt.close()
         # calculate means and variances of scores
-        plts = []
         plt.clf()
         plt.close()
         for x in range(len(iterList)):
@@ -2877,7 +2876,6 @@ class QMarxanToolboxCalibrateIterations(QgsProcessingAlgorithm):
         plt.clf()
         plt.close()
         # calculate means and variances of boundary
-        plts = []
         plt.clf()
         plt.close()
         for x in range(len(iterList)):
@@ -3034,5 +3032,4 @@ class QMarxanToolboxCalibrateIterations(QgsProcessingAlgorithm):
 
     def createInstance(self):
         return QMarxanToolboxCalibrateIterations()
-
 
