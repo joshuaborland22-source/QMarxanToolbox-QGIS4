@@ -40,12 +40,12 @@ import platform
 def runMarxanOnce(exeFile,workingDir,outDir,scenName,numReps,feedback):
 
     def writeLog(results,fName):
-        f = open(logFName+'.stdout','wb')
+        f = open(fName,'w',errors='ignore')
         stuff = results[0]
         if isinstance(stuff,str):
             f.write(stuff)
         elif isinstance(stuff,bytes):
-            f.write(stuff.decode('utf-8'))
+            f.write(stuff.decode('utf-8', errors='ignore'))
         f.close()
 
     # clear old results
@@ -66,6 +66,7 @@ def runMarxanOnce(exeFile,workingDir,outDir,scenName,numReps,feedback):
     runPercent = 0.0
     lastPercent = 0.0
     messageText = ''
+    hasWarnings = False
     abort = False
 
     loadStart = datetime.datetime.now()
